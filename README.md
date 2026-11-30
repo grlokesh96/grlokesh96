@@ -152,36 +152,12 @@ I'm a DevOps and DevSecOps Engineer focused on building secure, scalable, and re
 
 <div align="center">
 
-  <a href="https://github.com/grlokesh96">
-    <img
-      src="https://kgnio-profile-card.vercel.app/api/card?user=grlokesh96&theme=Cyber-city"
-      alt="GitHub Engineering Activity and Contribution Statistics"
-      width="100%"
-    />
-  </a>
-
-  <br/>
-
-  <!-- Engineering Activity Links -->
-  <a href="https://github.com/search?q=author%3Agrlokesh96&type=commits">
-    <img src="https://img.shields.io/badge/Commits-0D1117?style=for-the-badge&logo=git&logoColor=58A6FF" alt="Commits" />
-  </a>
-
-  <a href="https://github.com/search?q=is%3Apr+author%3Agrlokesh96&type=pullrequests">
-    <img src="https://img.shields.io/badge/Pull_Requests-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Pull Requests" />
-  </a>
-
-  <a href="https://github.com/search?q=is%3Apr+reviewed-by%3Agrlokesh96&type=pullrequests">
-    <img src="https://img.shields.io/badge/Code_Reviews-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Code Reviews" />
-  </a>
-
-  <a href="https://github.com/grlokesh96?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositories" />
-  </a>
-
-  <br/>
-
-  <sub>Build • Automate • Secure • Observe • Improve</sub>
+  <!-- Dynamic GitHub Profile Card -->
+  <img
+    src="https://kgnio-profile-card.vercel.app/api/card?user=grlokesh96&theme=Cyber-city"
+    alt="G. R. Lokesh's GitHub Profile Statistics"
+    width="100%"
+  />
 
 </div>
 
