@@ -146,33 +146,63 @@ I'm a DevOps and DevSecOps Engineer focused on building secure, scalable, and re
 - **AI-Assisted DevOps / AIOps** — Experiments with LLMs, RAG, and AI agents for runbook assistance, log analysis, and operational automation.
 
 
+
 ## 📊 GitHub Statistics & Engineering Activity
 
 <div align="center">
 
-  <!-- GitHub Statistics -->
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=grlokesh96&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <!-- GitHub Engineering Statistics -->
+  <a href="https://github.com/grlokesh96">
+    <img width="49%" 
+      src="https://github-readme-stats.vercel.app/api?username=grlokesh96&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github&custom_title=Engineering%20Statistics" 
+      alt="GitHub Engineering Statistics" />
+  </a>
 
   <!-- Contribution Streak -->
-  <img width="49%" src="https://streak-stats.demolab.com?user=grlokesh96&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <a href="https://github.com/grlokesh96">
+    <img width="49%" 
+      src="https://streak-stats.demolab.com?user=grlokesh96&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" 
+      alt="GitHub Contribution Streak" />
+  </a>
 
   <!-- Contribution Activity Graph -->
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=grlokesh96&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" />
+  <img width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=grlokesh96&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true&custom_title=Contribution%20Activity"
+    alt="GitHub Contribution Activity Graph" />
 
-  <!-- GitHub Profile Summary -->
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=grlokesh96&theme=tokyonight" alt="GitHub Profile Summary" />
+  <!-- Annual Engineering Activity -->
+  <img width="100%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=grlokesh96&theme=github_dark"
+    alt="Annual Engineering Activity" />
 
-  <!-- Repository Languages -->
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=grlokesh96&theme=tokyonight" alt="Repository Languages" />
+  <!-- Repository Language Distribution -->
+  <img width="49%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=grlokesh96&theme=github_dark"
+    alt="Repository Language Distribution" />
 
-  <!-- Engineering Statistics -->
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=grlokesh96&theme=tokyonight" alt="Engineering Statistics" />
+  <!-- Productive Development Hours -->
+  <img width="49%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=grlokesh96&theme=github_dark&utcOffset=5.5"
+    alt="Development Activity by Hour" />
 
 </div>
 
-<p align="center">
-  <i>Build • Automate • Secure • Observe • Improve</i>
-</p>
+<div align="center">
+
+  <a href="https://github.com/search?q=author%3Agrlokesh96&type=commits">
+    <img src="https://img.shields.io/badge/View-Commits-1F6FEB?style=for-the-badge&logo=git&logoColor=white" alt="View Commits" />
+  </a>
+
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Agrlokesh96">
+    <img src="https://img.shields.io/badge/View-Pull_Requests-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="View Pull Requests" />
+  </a>
+
+  <a href="https://github.com/grlokesh96?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+  </a>
+
+</div>
+
 
 
 ## 🌱 Currently Exploring
