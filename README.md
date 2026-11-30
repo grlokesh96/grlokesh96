@@ -147,61 +147,44 @@ I'm a DevOps and DevSecOps Engineer focused on building secure, scalable, and re
 
 
 
+
 ## 📊 GitHub Statistics & Engineering Activity
 
 <div align="center">
 
-  <!-- GitHub Engineering Statistics -->
   <a href="https://github.com/grlokesh96">
-    <img width="49%" 
-      src="https://github-readme-stats.vercel.app/api?username=grlokesh96&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github&custom_title=Engineering%20Statistics" 
-      alt="GitHub Engineering Statistics" />
+    <img
+      src="https://kgnio-profile-card.vercel.app/api/card?user=grlokesh96&theme=Cyber-city"
+      alt="GitHub Engineering Activity and Contribution Statistics"
+      width="100%"
+    />
   </a>
 
-  <!-- Contribution Streak -->
-  <a href="https://github.com/grlokesh96">
-    <img width="49%" 
-      src="https://streak-stats.demolab.com?user=grlokesh96&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" 
-      alt="GitHub Contribution Streak" />
-  </a>
+  <br/>
 
-  <!-- Contribution Activity Graph -->
-  <img width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=grlokesh96&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true&custom_title=Contribution%20Activity"
-    alt="GitHub Contribution Activity Graph" />
-
-  <!-- Annual Engineering Activity -->
-  <img width="100%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=grlokesh96&theme=github_dark"
-    alt="Annual Engineering Activity" />
-
-  <!-- Repository Language Distribution -->
-  <img width="49%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=grlokesh96&theme=github_dark"
-    alt="Repository Language Distribution" />
-
-  <!-- Productive Development Hours -->
-  <img width="49%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=grlokesh96&theme=github_dark&utcOffset=5.5"
-    alt="Development Activity by Hour" />
-
-</div>
-
-<div align="center">
-
+  <!-- Engineering Activity Links -->
   <a href="https://github.com/search?q=author%3Agrlokesh96&type=commits">
-    <img src="https://img.shields.io/badge/View-Commits-1F6FEB?style=for-the-badge&logo=git&logoColor=white" alt="View Commits" />
+    <img src="https://img.shields.io/badge/Commits-0D1117?style=for-the-badge&logo=git&logoColor=58A6FF" alt="Commits" />
   </a>
 
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Agrlokesh96">
-    <img src="https://img.shields.io/badge/View-Pull_Requests-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="View Pull Requests" />
+  <a href="https://github.com/search?q=is%3Apr+author%3Agrlokesh96&type=pullrequests">
+    <img src="https://img.shields.io/badge/Pull_Requests-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Pull Requests" />
+  </a>
+
+  <a href="https://github.com/search?q=is%3Apr+reviewed-by%3Agrlokesh96&type=pullrequests">
+    <img src="https://img.shields.io/badge/Code_Reviews-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Code Reviews" />
   </a>
 
   <a href="https://github.com/grlokesh96?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-Repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositories" />
   </a>
 
+  <br/>
+
+  <sub>Build • Automate • Secure • Observe • Improve</sub>
+
 </div>
+
 
 
 
