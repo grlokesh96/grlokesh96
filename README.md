@@ -145,18 +145,35 @@ I'm a DevOps and DevSecOps Engineer focused on building secure, scalable, and re
 - **Kubernetes Security & Secrets** — Workload identity, least-privilege access, policy enforcement, and Vault-based secrets management.
 - **AI-Assisted DevOps / AIOps** — Experiments with LLMs, RAG, and AI agents for runbook assistance, log analysis, and operational automation.
 
-## 📊 GitHub Statistics
+
+## 📊 GitHub Statistics & Engineering Activity
 
 <div align="center">
 
-  <!-- Dynamic GitHub Profile Card -->
-  <img
-    src="https://kgnio-profile-card.vercel.app/api/card?user=grlokesh96&theme=Cyber-city"
-    alt="G. R. Lokesh's GitHub Profile Statistics"
-    width="100%"
-  />
+  <!-- GitHub Statistics -->
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=grlokesh96&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+  <!-- Contribution Streak -->
+  <img width="49%" src="https://streak-stats.demolab.com?user=grlokesh96&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+
+  <!-- Contribution Activity Graph -->
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=grlokesh96&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" />
+
+  <!-- GitHub Profile Summary -->
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=grlokesh96&theme=tokyonight" alt="GitHub Profile Summary" />
+
+  <!-- Repository Languages -->
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=grlokesh96&theme=tokyonight" alt="Repository Languages" />
+
+  <!-- Engineering Statistics -->
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=grlokesh96&theme=tokyonight" alt="Engineering Statistics" />
 
 </div>
+
+<p align="center">
+  <i>Build • Automate • Secure • Observe • Improve</i>
+</p>
+
 
 ## 🌱 Currently Exploring
 
