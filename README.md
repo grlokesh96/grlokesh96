@@ -145,26 +145,18 @@ I'm a DevOps and DevSecOps Engineer focused on building secure, scalable, and re
 - **Kubernetes Security & Secrets** — Workload identity, least-privilege access, policy enforcement, and Vault-based secrets management.
 - **AI-Assisted DevOps / AIOps** — Experiments with LLMs, RAG, and AI agents for runbook assistance, log analysis, and operational automation.
 
-
 ## 📊 GitHub Statistics & Engineering Activity
 
 <div align="center">
 
+  <!-- Dynamic GitHub Profile Card -->
   <img
-    src="https://kgnio-profile-card.vercel.app/api/card?user=grlokesh96&theme=sunset"
-    alt="GitHub Profile Statistics"
+    src="https://kgnio-profile-card.vercel.app/api/card?user=grlokesh96&theme=SunSet" 
+    alt="G. R. Lokesh's GitHub Profile Statistics"
     width="100%"
   />
 
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Agrlokesh96">
-    <img
-      src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%3Apr%2Bauthor%3Agrlokesh96%26per_page%3D1&query=%24.total_count&label=Total%20PRs&color=F97316&style=for-the-badge&logo=github"
-      alt="Total Pull Requests"
-    />
-  </a>
-
 </div>
-
 
 ## 🌱 Currently Exploring
 
